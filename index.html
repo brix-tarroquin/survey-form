@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Midnight Snack Census</title>
+  </head>
+  <body>
+    <h1 id="title">The Midnight Snack Census</h1>
+    <p id="description">
+      It's late, the kitchen is dark, and you're standing in front of the
+      fridge. Tell us what happens next.
+    </p>
+
+    <form id="survey-form">
+      <fieldset>
+        <legend>Who's there?</legend>
+        <p>
+          <label id="name-label" for="name">Name</label><br>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </p>
+        <p>
+          <label id="email-label" for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </p>
+        <p>
+          <label id="number-label" for="number">Fridge visits per week (0 to 50)</label><br>
+          <input type="number" id="number" name="visits" min="0" max="50" placeholder="e.g. 4">
+        </p>
+        <p>
+          <label for="dropdown">When do you usually strike?</label><br>
+          <select id="dropdown" name="raid-time" required>
+            <option value="">Choose a time</option>
+            <option value="before-midnight">Before midnight</option>
+            <option value="midnight-to-two">Midnight to 2 a.m.</option>
+            <option value="two-to-four">2 a.m. to 4 a.m.</option>
+            <option value="after-four">After 4 a.m., so basically breakfast</option>
+          </select>
+        </p>
+      </fieldset>
+      <br>
+
+      <fieldset>
+        <legend>What's your style?</legend>
+        <label><input type="radio" name="style" value="plate" checked> I use a plate</label><br>
+        <label><input type="radio" name="style" value="container"> Straight from the container</label><br>
+        <label><input type="radio" name="style" value="standing"> Standing up, door still open</label>
+      </fieldset>
+      <br>
+
+      <fieldset>
+        <legend>What do you reach for? Pick any.</legend>
+        <label><input type="checkbox" name="snacks" value="leftovers"> Leftovers</label><br>
+        <label><input type="checkbox" name="snacks" value="cheese"> Cheese</label><br>
+        <label><input type="checkbox" name="snacks" value="cereal"> Cereal</label><br>
+        <label><input type="checkbox" name="snacks" value="ice-cream"> Ice cream</label><br>
+        <label><input type="checkbox" name="snacks" value="pickles"> Pickles</label>
+      </fieldset>
+
+      <p>
+        <label for="comments">Anything else to confess?</label><br>
+        <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Describe your finest midnight creation"></textarea>
+      </p>
+
+      <button type="submit" id="submit">Submit and close the fridge</button>
+    </form>
+  </body>
+</html>
